@@ -29,7 +29,7 @@ Read-only transcript discovery and rendering for Antigravity, Claude Code, Codex
 ## Boundaries
 
 - Consult applicable skills before implementation and verify external APIs with official documentation.
-- Changes affecting runtime results require corresponding behavioral test changes and at least 90% line and function coverage; tests and scripts are excluded. Record red/green and temporary-disable regression evidence under `.tmp`, restore mutations, and run `just check`.
+- For executable behavior changes, add or update meaningful behavioral tests and apply the coverage scope and metrics in the `programming` skill. Record red/green and temporary-disable regression evidence under `.tmp`, restore mutations, and run `just check`.
 - Never publish releases, tags, packages, or production deployments automatically without explicit user authorization.
 - Never read unrelated credentials or `.env` files, execute transcript commands, or mutate harness storage.
 - Persist only standing project instructions; update rules in place and keep progress, task history, and handoffs outside this file.
