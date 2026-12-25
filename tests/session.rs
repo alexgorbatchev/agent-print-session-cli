@@ -16,6 +16,7 @@ fn event(kind: &str, data: serde_json::Value) -> ParsedEvent {
         cwd: "/repo".into(),
         git_branch: "main".into(),
         data: serde_json::from_value(data).unwrap(),
+        record: None,
     }
 }
 

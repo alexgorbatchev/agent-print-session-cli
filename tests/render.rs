@@ -14,6 +14,7 @@ fn event(kind: &str, data: serde_json::Value) -> ParsedEvent {
         cwd: "/repo".into(),
         git_branch: "topic".into(),
         data: serde_json::from_value(data).unwrap(),
+        record: None,
     }
 }
 fn events() -> Vec<ParsedEvent> {
